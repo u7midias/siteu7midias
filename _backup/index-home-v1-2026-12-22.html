@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Consultoria de marketing para quem já faz um bom trabalho e quer que mais gente chegue, confie e chame. Comece por um diagnóstico gratuito pelo WhatsApp.">
+<meta property="og:title" content="U7 Mídias | Consultoria de marketing para negócios que querem vender mais">
+<meta property="og:description" content="Consultoria de marketing para quem já faz um bom trabalho e quer que mais gente chegue, confie e chame. Comece por um diagnóstico gratuito pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://u7midias.marketing/assets/img/logo-u7.jpg">
+<meta property="og:url" content="https://u7midias.marketing">
+<link rel="icon" href="/assets/img/logo-u7.jpg">
+<title>U7 Mídias | Consultoria de marketing para negócios que querem vender mais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1f14;
+  --deep:#082a18;
+  --deep-2:#0c3a20;
+  --green:#14803f;
+  --vivid:#1db954;
+  --vivid-soft:#e2f4e7;
+  --mint:#eef4ef;
+  --paper:#ffffff;
+  --muted:#52665a;
+  --line:#dce6de;
+  --amber-bg:#fff8e6;
+  --amber-line:#d9a92c;
+  --radius:18px;
+  --shadow:0 24px 60px rgba(8,42,24,.14);
+  --bottom-safe:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.65;
+  padding-bottom:var(--bottom-safe);
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block}
+a{color:inherit}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--vivid);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section,#sistema,#servicos{scroll-margin-top:96px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:28px;min-height:72px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-size:1.28rem;letter-spacing:-.02em;white-space:nowrap}
+.logo-mark{
+  width:42px;height:42px;border-radius:11px;background:var(--deep);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+  font-size:.95rem;font-weight:800;letter-spacing:-.02em;line-height:1;
+}
+.logo-mark em{font-style:normal;color:var(--vivid)}
+.logo-img{width:42px;height:42px;border-radius:11px;object-fit:cover;display:block;flex:none}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.main a{
+  text-decoration:none;font-weight:500;font-size:.97rem;color:var(--ink);
+  padding:10px 13px;border-radius:10px;display:inline-flex;align-items:center;min-height:44px;
+}
+nav.main a:hover{background:var(--mint);color:var(--deep-2)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:13px 26px;border-radius:12px;border:2px solid transparent;
+  font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;text-align:center;
+  transition:transform .15s ease,background .15s ease,color .15s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark{background:var(--deep);color:#fff}
+.btn-dark:hover{background:var(--deep-2)}
+.btn-green{background:var(--vivid);color:#06280f}
+.btn-green:hover{background:#25cc63}
+.btn-ghost{background:transparent;color:var(--deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--green);color:var(--green)}
+.btn-header{min-height:46px;padding:10px 20px;white-space:nowrap}
+.menu-toggle{
+  display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;cursor:pointer;place-items:center;
+}
+.menu-toggle svg{width:24px;height:24px}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--mint) 100%);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:72px 0 84px}
+.tag{
+  display:inline-block;background:var(--vivid-soft);color:var(--deep-2);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 14px;border-radius:6px;margin-bottom:22px;
+}
+h1{
+  margin:0 0 22px;font-size:clamp(2.35rem,4.6vw,3.9rem);line-height:1.08;
+  font-weight:800;letter-spacing:-.025em;
+}
+h1 .hl{color:var(--green)}
+.lead{margin:0 0 32px;font-size:1.13rem;color:var(--muted);max-width:36em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}
+.micro{margin:0;font-size:.93rem;color:var(--muted);max-width:34em}
+.micro strong{color:var(--deep-2)}
+
+/* cartão diagnóstico */
+.diag-card{
+  background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
+  padding:30px;position:relative;
+}
+.diag-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:8px;border-radius:24px 24px 0 0;
+  background:linear-gradient(90deg,var(--deep),var(--vivid));
+}
+.diag-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin:6px 0 6px}
+.diag-head h2{margin:0;font-size:1.35rem;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.diag-head p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
+.diag-badge{
+  flex:none;background:var(--deep);color:#fff;font-size:.72rem;font-weight:700;
+  letter-spacing:.07em;text-transform:uppercase;padding:6px 10px;border-radius:6px;margin-top:4px;
+}
+.diag-list{list-style:none;margin:18px 0 0;padding:0}
+.diag-list li{
+  display:flex;gap:15px;align-items:flex-start;padding:16px 4px;border-top:1px solid var(--line);
+}
+.diag-ico{
+  flex:none;width:44px;height:44px;border-radius:12px;background:var(--vivid-soft);
+  display:grid;place-items:center;color:var(--deep-2);
+}
+.diag-ico svg{width:22px;height:22px}
+.diag-list h3{margin:1px 0 2px;font-size:1.02rem;font-weight:600}
+.diag-list p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.55}
+.diag-check{margin-left:auto;flex:none;color:var(--vivid);margin-top:4px}
+.diag-check svg{width:24px;height:24px}
+.diag-foot{
+  margin-top:20px;background:var(--deep);color:#e6f5ea;border-radius:14px;
+  padding:16px 20px;display:flex;gap:12px;align-items:center;font-weight:600;font-size:.98rem;
+}
+.diag-foot svg{flex:none;width:24px;height:24px;color:var(--vivid)}
+
+/* ---------- seções genéricas ---------- */
+.section{padding:88px 0}
+.section.alt{background:var(--mint)}
+.section-head{max-width:760px;margin-bottom:48px}
+.section-head h2{
+  margin:0 0 14px;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.15;
+  font-weight:800;letter-spacing:-.02em;
+}
+.section-head p{margin:0;color:var(--muted);font-size:1.06rem}
+.kicker{
+  display:inline-block;color:var(--green);font-size:.8rem;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;
+}
+
+/* dores */
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.pain-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;
+}
+.pain-ico{
+  width:52px;height:52px;border-radius:14px;background:var(--deep);color:var(--vivid);
+  display:grid;place-items:center;margin-bottom:20px;
+}
+.pain-ico svg{width:26px;height:26px}
+.pain-card h3{margin:0 0 10px;font-size:1.22rem;font-weight:700;line-height:1.35}
+.pain-card p{margin:0;color:var(--muted);font-size:.99rem}
+.pain-closing{
+  margin:30px 0 0;font-size:1.12rem;font-weight:600;color:var(--deep-2);max-width:44em;
+}
+.for-who{
+  margin-top:26px;background:var(--deep);color:#e9f6ec;border-radius:var(--radius);
+  padding:30px 34px;display:grid;grid-template-columns:auto 1fr;gap:14px 36px;align-items:center;
+}
+.for-who h3{margin:0;font-size:1.15rem;font-weight:700;color:#fff;white-space:nowrap}
+.for-who p{margin:0;font-size:1rem}
+.for-who .not{grid-column:2;color:#b9d8c2;font-size:.95rem}
+
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;position:relative;
+}
+.step-num{
+  font-size:3.1rem;font-weight:800;line-height:1;color:var(--vivid-soft);
+  -webkit-text-stroke:2px var(--green);margin-bottom:18px;letter-spacing:-.02em;
+}
+.step h3{margin:0 0 10px;font-size:1.28rem;font-weight:700}
+.step p{margin:0;color:var(--muted);font-size:.99rem}
+.step-arrow{
+  position:absolute;top:52px;right:-24px;z-index:2;width:26px;height:26px;color:var(--green);
+}
+
+/* o que cobre */
+.cover-intro{
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:-18px 0 34px;
+  font-weight:600;color:var(--deep-2);
+}
+.cover-intro .pill{
+  background:var(--deep);color:#fff;border-radius:999px;padding:8px 18px;font-size:.92rem;
+}
+.cover-intro .pill.light{background:var(--vivid-soft);color:var(--deep-2)}
+.cover-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cover-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;
+  display:flex;flex-direction:column;
+}
+.cover-card .num{font-size:.85rem;font-weight:700;color:var(--green);letter-spacing:.08em;margin-bottom:14px}
+.cover-card h3{margin:0 0 10px;font-size:1.2rem;font-weight:700;line-height:1.35}
+.cover-card p{margin:0;color:var(--muted);font-size:.98rem}
+.cover-card.support{background:var(--mint);border-style:dashed;border-color:#b9cfbe}
+.support-tag{
+  align-self:flex-start;margin-top:18px;background:#fff;border:1px solid #b9cfbe;color:var(--deep-2);
+  font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:6px;
+}
+
+
+
+/* pontos fortes */
+.strength-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.strength-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;display:flex;gap:18px;align-items:flex-start}
+.strength-ico{flex:none;width:48px;height:48px;border-radius:13px;background:var(--deep);color:var(--vivid);display:grid;place-items:center}
+.strength-ico svg{width:24px;height:24px}
+.strength-card h3{margin:2px 0 8px;font-size:1.16rem;font-weight:700;line-height:1.35}
+.strength-card p{margin:0;color:var(--muted);font-size:.98rem}
+
+
+/* diagnóstico / prova honesta */
+.section.dark{background:var(--deep);color:#e9f6ec}
+.section.dark .section-head h2{color:#fff}
+.section.dark .section-head p{color:#b9d8c2}
+.section.dark .kicker{color:var(--vivid)}
+.section.dark .step h3{color:var(--ink)}
+.receive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.receive-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:28px 24px;
+}
+.receive-card .n{
+  width:38px;height:38px;border-radius:50%;background:var(--vivid);color:#06280f;
+  display:grid;place-items:center;font-weight:800;margin-bottom:18px;
+}
+.receive-card h3{margin:0;font-size:1.05rem;font-weight:600;line-height:1.45;color:#fff}
+.honest-note{
+  margin-top:34px;display:flex;gap:16px;align-items:flex-start;
+  border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:24px 28px;
+  font-size:1.02rem;
+}
+.honest-note svg{flex:none;width:28px;height:28px;color:var(--vivid);margin-top:2px}
+.honest-note p{margin:0}
+.dark-cta{margin-top:34px}
+
+/* dicas */
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tip-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;
+  text-decoration:none;display:flex;flex-direction:column;min-height:100%;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.tip-card:hover{border-color:var(--green);transform:translateY(-2px)}
+.tip-cat{
+  align-self:flex-start;background:var(--vivid-soft);color:var(--deep-2);
+  font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:6px;margin-bottom:18px;
+}
+.tip-card h3{margin:0 0 10px;font-size:1.22rem;font-weight:700;line-height:1.4}
+.tip-card p{margin:0 0 22px;color:var(--muted);font-size:.98rem}
+.tip-link{margin-top:auto;font-weight:600;color:var(--green);display:inline-flex;gap:8px;align-items:center}
+.tip-link svg{width:18px;height:18px}
+
+/* FAQ */
+.faq-list{max-width:820px}
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:none;border:0;cursor:pointer;text-align:left;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:24px 4px;font-size:1.1rem;font-weight:600;color:var(--ink);min-height:56px;
+}
+.faq-q .chev{
+  flex:none;width:36px;height:36px;border-radius:50%;background:var(--mint);
+  display:grid;place-items:center;color:var(--deep-2);transition:transform .2s ease;
+}
+.faq-q .chev svg{width:18px;height:18px}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg);background:var(--vivid-soft)}
+.faq-a{padding:0 4px 26px;color:var(--muted);max-width:44em}
+.faq-a p{margin:0}
+.faq-a[hidden]{display:none}
+
+/* contato */
+.contact-in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact-info h2{margin:0 0 16px;font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.contact-info>p{margin:0 0 36px;color:var(--muted);font-size:1.06rem;max-width:30em}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.info-list li{display:flex;gap:16px;align-items:center}
+.info-ico{
+  flex:none;width:48px;height:48px;border-radius:13px;background:#fff;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--green);font-weight:800;font-size:.85rem;
+}
+.info-ico svg{width:22px;height:22px}
+.info-list small{display:block;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.info-list a,.info-list strong{font-weight:600;font-size:1.05rem;text-decoration:none}
+.info-list a:hover{color:var(--green);text-decoration:underline}
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
+  padding:36px 34px;
+}
+.form-card h3{margin:0 0 6px;font-size:1.35rem;font-weight:700}
+.form-card>p{margin:0 0 26px;color:var(--muted);font-size:.96rem}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:600;font-size:.94rem;margin-bottom:8px}
+.field label .opt{color:var(--muted);font-weight:500}
+.field input,.field textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:12px;background:#fff;
+  padding:13px 16px;font-size:1rem;color:var(--ink);min-height:52px;
+}
+.field textarea{min-height:96px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#93a89a}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--vivid-soft)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-card .btn{width:100%}
+.privacy{margin:16px 0 0;font-size:.86rem;color:var(--muted);text-align:center}
+.form-status{margin:14px 0 0;font-size:.93rem;font-weight:600;color:var(--green);text-align:center}
+.form-status:empty{display:none}
+
+/* rodapé */
+footer.site{background:var(--deep);color:#cfe6d6;padding:64px 0 40px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;margin-bottom:44px}
+.footer-brand .logo{color:#fff;margin-bottom:16px}
+.footer-brand .logo-mark{background:#fff;color:var(--deep)}
+.footer-brand p{margin:0;max-width:26em;font-size:.98rem}
+footer.site h3{margin:0 0 18px;color:#fff;font-size:1rem;font-weight:700}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.footer-links a{
+  text-decoration:none;display:inline-flex;align-items:center;min-height:38px;padding:4px 0;
+}
+.footer-links a:hover{color:#fff;text-decoration:underline}
+.footer-contact{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:.98rem}
+.footer-contact a{text-decoration:none;font-weight:600;color:#fff}
+.footer-contact a:hover{text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);padding-top:26px;
+  display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:.9rem;color:#a9c8b3;
+}
+
+/* quem já confia */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 30px;
+}
+.case-card .case-mark{
+  width:48px;height:48px;border-radius:13px;background:var(--vivid-soft);
+  color:var(--deep-2);display:grid;place-items:center;margin-bottom:20px;
+}
+.case-card .case-mark svg{width:24px;height:24px}
+.case-card h3{margin:0 0 10px;font-size:1.3rem;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.case-card p{margin:0;color:var(--muted);font-size:.99rem}
+
+/* botão flutuante */
+.float-wa{
+  position:fixed;right:20px;z-index:60;
+  bottom:calc(20px + var(--bottom-safe));
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--vivid);color:#06280f;font-weight:700;font-size:.98rem;
+  text-decoration:none;padding:15px 24px;border-radius:999px;min-height:54px;
+  box-shadow:0 14px 34px rgba(20,128,63,.35);
+  transition:opacity .25s ease,transform .25s ease;
+}
+.float-wa svg{width:22px;height:22px}
+.float-wa:hover{background:#25cc63}
+.float-wa.is-hidden{display:none}
+
+
+/* caminho em quatro momentos */
+.steps.four{grid-template-columns:repeat(4,1fr)}
+.channel-note{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 30px}
+.channel-note p{margin:0 0 16px;color:var(--muted);max-width:52em}
+.channel-note strong{color:var(--deep-2)}
+.channel-pills{display:flex;flex-wrap:wrap;gap:10px}
+.channel-pills span{background:var(--vivid-soft);color:var(--deep-2);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.proof-wrap{margin-top:0}
+.proof-wrap>h2{margin:0 0 22px;font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fit-card{border-radius:var(--radius);padding:32px 30px;border:1px solid var(--line);background:#fff}
+.fit-card.yes{background:var(--deep);color:#e9f6ec;border-color:var(--deep)}
+.fit-card h3{margin:0 0 16px;font-size:1.28rem;font-weight:700;line-height:1.35}
+.fit-card.yes h3{color:#fff}
+.fit-card ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.fit-card li{display:flex;gap:12px;align-items:flex-start}
+.fit-card li svg{flex:none;width:22px;height:22px;margin-top:3px;color:var(--green)}
+.fit-card.yes li svg{color:var(--vivid)}
+.fit-card p{margin:18px 0 0;color:var(--muted)}
+.fit-card.yes p{color:#b9d8c2}
+@media (max-width:1020px){.steps.four{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.steps.four,.fit-grid{grid-template-columns:1fr}.channel-note{padding:24px 22px}.fit-card{padding:28px 24px}}
+
+/* menu com Notícias: sem estouro entre desktop e mobile */
+@media (max-width:1080px){
+  .header-in{gap:16px}
+  nav.main a{padding:10px 8px;font-size:.93rem}
+  .btn-header{padding:10px 16px}
+}
+@media (max-width:1020px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 18px;
+    box-shadow:0 24px 40px rgba(8,42,24,.10);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{width:100%;font-size:1.05rem;padding:13px 12px}
+  .menu-toggle{display:grid}
+  .btn-header{display:none}
+}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1020px){
+  .receive-grid{grid-template-columns:repeat(2,1fr)}
+  .cover-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 18px;
+    box-shadow:0 24px 40px rgba(8,42,24,.10);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{width:100%;font-size:1.05rem;padding:13px 12px}
+  .menu-toggle{display:grid}
+  .btn-header{display:none}
+  .hero-in{grid-template-columns:1fr;gap:44px;padding:48px 0 64px}
+  .contact-in{grid-template-columns:1fr;gap:44px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .section{padding:64px 0}
+  .section-head{margin-bottom:36px}
+  .pain-grid,.steps,.tips-grid,.cover-grid,.strength-grid,.case-grid{grid-template-columns:1fr}
+  .step-arrow{display:none}
+  .pain-closing{
+  margin:30px 0 0;font-size:1.12rem;font-weight:600;color:var(--deep-2);max-width:44em;
+}
+.for-who{grid-template-columns:1fr;gap:10px;padding:26px 24px}
+  .for-who .not{grid-column:1}
+  .form-row{grid-template-columns:1fr}
+  .form-card{padding:30px 24px}
+  .hero-ctas .btn{flex:1 1 100%;padding-inline:16px;font-size:.97rem}
+  .diag-card{padding:26px 22px}
+  .footer-grid{grid-template-columns:1fr;gap:34px}
+  .float-wa{right:16px;padding:14px 20px;font-size:.94rem}
+}
+@media (max-width:460px){
+  .receive-grid{grid-template-columns:1fr}
+  .diag-check{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="#topo" aria-label="U7 Mídias, voltar ao início">
+      <img class="logo-img" src="/assets/img/logo-u7.jpg" alt="" width="42" height="42">
+      U7 Mídias
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#caminho">O caminho até a venda</a></li>
+        <li><a href="#mecanismo">Como trabalhamos</a></li>
+        <li><a href="#diagnostico">Diagnóstico</a></li>
+        <li><a href="/noticias/">Notícias</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-dark btn-header" href="https://wa.me/5511934121551?text=Ol%C3%A1%2C%20U7%20M%C3%ADdias!%20Quero%20pedir%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20neg%C3%B3cio.%20Vou%20contar%20como%20vendo%20hoje%20e%20onde%20sinto%20que%20trava." target="_blank" rel="noopener">Diagnóstico gratuito</a>
+  </div>
+</header>
+
+<main id="topo">
+
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-in">
+      <div>
+        <span class="tag">Consultoria de marketing para vender com mais constância</span>
+        <h1 id="hero-title">A gente cuida do marketing para <span class="hl">você cuidar do seu negócio</span>.</h1>
+        <p class="lead">Como consultoria de marketing, a U7 organiza sua presença, seu conteúdo e suas conversas no WhatsApp para a pessoa entender o que você faz, confiar no seu trabalho e saber qual é o próximo passo. Comece por um diagnóstico gratuito pelo WhatsApp e veja onde a venda está travando hoje.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-green" href="https://wa.me/5511934121551?text=Ol%C3%A1%2C%20U7%20M%C3%ADdias!%20Quero%20pedir%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20neg%C3%B3cio.%20Vou%20contar%20como%20vendo%20hoje%20e%20onde%20sinto%20que%20trava." target="_blank" rel="noopener">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+            Pedir diagnóstico gratuito no WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#caminho">Ver o caminho até a venda</a>
+        </div>
+        <p class="micro">Você fala direto com a U7 Mídias e pode começar com uma mensagem curta, do seu jeito. <strong>Retorno em até 24 horas, de segunda a sexta.</strong></p>
+      </div>
+
+      <div class="diag-card" aria-label="Onde a venda pode estar travando">
+        <div class="diag-head">
+          <div>
+            <h2>Onde a venda pode estar travando</h2>
+            <p>Antes de comprar, o cliente passa por três momentos. Em qualquer um deles, ele pode desistir e chamar outro negócio.</p>
+          </div>
+          <span class="diag-badge">Diagnóstico gratuito</span>
+        </div>
+        <ul class="diag-list">
+          <li>
+            <span class="diag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
+            <div>
+              <h3>A pessoa procura e não encontra você</h3>
+              <p>Ela resolve a necessidade com o concorrente que apareceu primeiro no celular dela.</p>
+            </div>
+            <span class="diag-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+          </li>
+          <li>
+            <span class="diag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+            <div>
+              <h3>A pessoa encontra, mas fica na dúvida</h3>
+              <p>Ela não entende rápido o que você vende, se você atende na região dela ou qual é o próximo passo para fechar.</p>
+            </div>
+            <span class="diag-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+          </li>
+          <li>
+            <span class="diag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div>
+              <h3>A pessoa chama, mas a conversa esfria</h3>
+              <p>Ela pergunta o preço, a resposta demora ou vem sem próximo passo, e ela fecha com outro.</p>
+            </div>
+            <span class="diag-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+          </li>
+        </ul>
+        <div class="diag-foot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          O diagnóstico gratuito mostra qual dessas travas está custando venda hoje.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cenas-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cenas-title">Você já sustenta o negócio. A venda trava no caminho até a conversa.</h2>
+        <p>Quem conhece seu trabalho sabe o valor dele. O problema costuma aparecer antes da primeira conversa, quando a pessoa ainda está tentando entender, confiar e decidir se chama. São cenas comuns de quem está tocando tudo ao mesmo tempo.</p>
+      </div>
+      <div class="pain-grid">
+        <article class="pain-card">
+          <span class="pain-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.5 15.4c1.6.8 2.7 2.3 3.1 4.6"/></svg></span>
+          <h3>A indicação chega, mas a confiança não se confirma</h3>
+          <p>Alguém fala bem de você e a pessoa vai conferir. Ela procura seu nome, olha o que encontra e não consegue confirmar rápido o que você faz, como trabalha e qual é o próximo passo. A confiança que veio da indicação esfria antes da mensagem.</p>
+        </article>
+        <article class="pain-card">
+          <span class="pain-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <h3>A pessoa procura, compara e não entende por que chamar você</h3>
+          <p>Ela está no celular, com pressa, comparando opções parecidas. Se a oferta fica confusa e a prova do seu cuidado não aparece, sobra só o preço para comparar. E preço sozinho quase nunca conta a história inteira do seu trabalho.</p>
+        </article>
+        <article class="pain-card">
+          <span class="pain-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5h6M9 13h4"/></svg></span>
+          <h3>A conversa começa bem e para depois do preço</h3>
+          <p>A pessoa chama, pergunta quanto custa e recebe só o número. Sem contexto, sem um próximo passo combinado e com a sua rotina apertando do outro lado, o retorno fica para depois. Quando você percebe, a conversa já esfriou.</p>
+        </article>
+        <article class="pain-card">
+          <span class="pain-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <h3>Quando a rotina aperta, sua presença some junto</h3>
+          <p>Você está atendendo, entregando e resolvendo o dia. O conteúdo para, a informação fica antiga e quem chega não enxerga o cuidado que existe no seu trabalho hoje. Não falta vontade. Falta um caminho que caiba na rotina real.</p>
+        </article>
+      </div>
+      <p class="pain-closing">Nada disso apaga o que você já construiu. Só mostra que o valor do seu trabalho ainda não está chegando com a mesma clareza para quem está de fora.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="caminho" aria-labelledby="caminho-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="caminho-title">Quem indica você já sabe o valor do seu trabalho. Quem ainda não conhece precisa enxergar isso antes de chamar.</h2>
+        <p>Nem sempre falta esforço, qualidade ou postagem. Muitas vezes, a venda trava em um ponto do caminho entre a pessoa procurar e ela fechar. Quando a gente enxerga esse ponto, o próximo passo fica muito mais claro.</p>
+      </div>
+      <div class="steps four">
+        <article class="step">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Procurar</h3>
+          <p>A pessoa tem uma necessidade e procura no celular. Ela precisa encontrar você com informação certa e atual.</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Confiar</h3>
+          <p>Antes de chamar, ela confere rotina, cuidado e prova real para entender se faz sentido conversar com você.</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Chamar</h3>
+          <p>Com a oferta clara e o próximo passo óbvio, chamar deixa de ser um esforço e vira a decisão natural.</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true">4</div>
+          <h3>Fechar</h3>
+          <p>Na conversa, contexto, retorno combinado e condução ajudam a pessoa a decidir sem esfriar no meio do caminho.</p>
+        </article>
+      </div>
+      <div class="channel-note" id="sistema">
+        <p><strong>Os canais entram depois dessa leitura.</strong> Google, Instagram, WhatsApp, anúncios e ferramentas de IA são meios. A U7 escolhe onde mexer a partir do ponto em que a sua venda trava, e não a partir de um pacote igual para todo mundo.</p>
+        <div class="channel-pills" aria-label="Meios usados conforme a necessidade">
+          <span>Google</span><span>Instagram</span><span>WhatsApp</span><span>Anúncios</span><span>IA com critério</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mecanismo" aria-labelledby="mecanismo-title">
+    <div class="wrap" id="servicos">
+      <div class="section-head">
+        <h2 id="mecanismo-title">A U7 encontra a trava antes de pedir mais esforço de você</h2>
+        <p>Esse é o jeito de trabalhar da consultoria. Em vez de começar postando mais ou anunciando mais, a gente olha o caminho inteiro, organiza o ponto que está segurando a venda e só então decide o que produzir, onde aparecer e como conduzir a conversa.</p>
+      </div>
+      <div class="strength-grid">
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Enxergar onde a venda trava</h3>
+            <p>A gente acompanha a pessoa desde a procura até a decisão e corrige primeiro o ponto que está fazendo a conversa nem começar, ou parar no meio.</p>
+          </div>
+        </article>
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Transformar rotina em confiança</h3>
+            <p>O cuidado que já existe no seu dia a dia vira prova visível. Quem chega sem indicação passa a enxergar o valor antes de pedir o preço.</p>
+          </div>
+        </article>
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Deixar a oferta e o próximo passo claros</h3>
+            <p>A pessoa entende o que você faz, para quem faz e como chama, sem precisar adivinhar nem montar o quebra-cabeça sozinha.</p>
+          </div>
+        </article>
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Cuidar da conversa depois do primeiro contato</h3>
+            <p>No WhatsApp, a resposta ganha contexto, próximo passo e retorno combinado. A conversa deixa de depender só da sua memória no meio da correria.</p>
+          </div>
+        </article>
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Produzir com constância a partir da rotina</h3>
+            <p>Conteúdo nasce do trabalho real, com artes, legendas e stories pensados para quem está atendendo e vendendo ao mesmo tempo.</p>
+          </div>
+        </article>
+        <article class="strength-card">
+          <span class="strength-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <div>
+            <h3>Olhar números e conversas para decidir</h3>
+            <p>A gente acompanha o que traz contato e o que faz a conversa avançar, para insistir no que funciona e ajustar o que não está ajudando.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="muda-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="muda-title">O que muda quando cada ponto fica claro</h2>
+        <p>A U7 não promete venda em prazo certo. O compromisso é organizar o caminho para a pessoa entender, confiar e chamar com mais segurança, e acompanhar o que acontece depois.</p>
+      </div>
+      <div class="pain-grid">
+        <article class="pain-card">
+          <h3>A pessoa entende rápido o que você faz</h3>
+          <p>Quem chega pela primeira vez não precisa caçar informação. A oferta, o cuidado e o próximo passo aparecem logo, na ordem em que a dúvida surge.</p>
+        </article>
+        <article class="pain-card">
+          <h3>A prova aparece antes da conversa</h3>
+          <p>Rotina, processo e resultado real mostram seu valor antes da pergunta sobre preço. A conversa começa com mais confiança e menos explicação repetida.</p>
+        </article>
+        <article class="pain-card">
+          <h3>A conversa continua depois do preço</h3>
+          <p>Em vez de parar no número, a pessoa recebe contexto e sabe qual é o próximo passo. Se ela precisar pensar, fica um retorno combinado, não um silêncio.</p>
+        </article>
+        <article class="pain-card">
+          <h3>O conteúdo cabe na sua semana</h3>
+          <p>A produção se apoia no que você já vive no trabalho, com organização e conferência antes de publicar. Constância sem transformar seu dia em uma segunda jornada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="confianca-title">
+    <div class="wrap">
+      <div class="proof-wrap">
+        <h2 id="confianca-title">Confiança se constrói mostrando o trabalho</h2>
+        <div class="cover-grid">
+          <article class="cover-card">
+            <div class="num">01</div>
+            <h3>Processo visível</h3>
+            <p>Você sabe quais perguntas o diagnóstico faz, o que será olhado e em que ordem as prioridades aparecem. Nada de caixa-preta.</p>
+          </article>
+          <article class="cover-card">
+            <div class="num">02</div>
+            <h3>Bastidor real</h3>
+            <p>A prova vem da sua rotina e do seu cuidado de verdade. É esse material que ajuda quem ainda não conhece a confiar.</p>
+          </article>
+          <article class="cover-card">
+            <div class="num">03</div>
+            <h3>Limite claro</h3>
+            <p>Sem número inventado e sem promessa milagrosa. O compromisso da U7 é leitura honesta, organização e ajuste constante.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="clientes" aria-labelledby="clientes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="clientes-title">Quem já confia na U7</h2>
+        <p>Trabalho contínuo, com rotina de produção, leitura do que acontece e ajuste do próximo passo.</p>
+      </div>
+      <div class="case-grid">
+        <article class="case-card">
+          <span class="case-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <h3>Horta em Casa</h3>
+          <p>Parceria contínua, com rotina de ofertas.</p>
+        </article>
+        <article class="case-card">
+          <span class="case-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <h3>Churrascaria do 30</h3>
+          <p>Rotina de conteúdo e decisões acompanhadas de perto.</p>
+        </article>
+        <article class="case-card">
+          <span class="case-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg></span>
+          <h3>Seu Chico</h3>
+          <p>Trabalho contínuo de conteúdo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="diagnostico" aria-labelledby="diagnostico-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="diagnostico-title">Você sai do diagnóstico sabendo o próximo passo</h2>
+        <p>O diagnóstico é gratuito e não é uma conversa genérica sobre marketing. É uma leitura do caminho que o seu cliente faz hoje e dos pontos onde ele desiste.</p>
+      </div>
+      <div class="receive-grid">
+        <article class="receive-card">
+          <div class="n" aria-hidden="true">1</div>
+          <h3>Como o cliente encontra o seu negócio quando procura no celular</h3>
+        </article>
+        <article class="receive-card">
+          <div class="n" aria-hidden="true">2</div>
+          <h3>O que ele entende, ou não entende, quando entra no seu perfil</h3>
+        </article>
+        <article class="receive-card">
+          <div class="n" aria-hidden="true">3</div>
+          <h3>O que acontece depois que ele chama no WhatsApp</h3>
+        </article>
+        <article class="receive-card">
+          <div class="n" aria-hidden="true">4</div>
+          <h3>Quais são os três próximos passos, em ordem de prioridade</h3>
+        </article>
+      </div>
+      <div class="honest-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+        <p>Sem número inventado e sem promessa milagrosa. A gente trabalha com rotina, resultado real e ajuste constante.</p>
+      </div>
+      <div class="dark-cta">
+        <a class="btn btn-green" href="https://wa.me/5511934121551?text=Ol%C3%A1%2C%20U7%20M%C3%ADdias!%20Quero%20pedir%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20neg%C3%B3cio.%20Vou%20contar%20como%20vendo%20hoje%20e%20onde%20sinto%20que%20trava." target="_blank" rel="noopener">Pedir diagnóstico gratuito no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sentido-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sentido-title">Para quem esse trabalho faz sentido</h2>
+        <p>Consultoria boa também sabe dizer quando não é o momento. Isso protege seu dinheiro, seu tempo e a confiança dos dois lados.</p>
+      </div>
+      <div class="fit-grid">
+        <article class="fit-card yes">
+          <h3>Faz sentido quando você já tem um trabalho que as pessoas valorizam</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Quem conhece, confia e indica, mas quem chega de fora ainda não enxerga esse valor.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Você quer vender com mais constância, sem depender só de indicação ou de semana boa.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Você aceita mostrar rotina e prova real, no seu ritmo, e organizar a conversa com acompanhamento.</span></li>
+          </ul>
+          <p>É para esse momento que a U7 organiza presença, conteúdo e conversa como um caminho só.</p>
+        </article>
+        <article class="fit-card">
+          <h3>Talvez não seja o momento se a expectativa é outra</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Você procura promessa rápida de venda, sem olhar o caminho que a pessoa faz até decidir.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Você não quer mostrar nenhuma prova do trabalho, nem mesmo a rotina mais simples.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Hoje a prioridade é resolver entrega, preço ou capacidade antes de chamar mais gente.</span></li>
+          </ul>
+          <p>Se for esse o caso, o diagnóstico ajuda a enxergar a ordem certa. Sem vergonha e sem empurrar pacote.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">Dúvidas de quem está pensando em chamar</h2>
+        <p>Antes de chamar, é normal querer entender como o trabalho funciona na prática, quanto tempo pede de você e quando o valor aparece. As respostas abaixo seguem o mesmo tom direto da conversa no WhatsApp.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+            Meu perfil ainda não está organizado. Preciso arrumar tudo antes de chamar?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+            <p>Não precisa arrumar nada antes. No diagnóstico, a U7 olha o que já existe, o que está faltando e por onde faz sentido começar, para você não gastar tempo nem dinheiro na ordem errada.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+            Eu não tenho tempo de postar todo dia, nem quero virar personagem. Isso funciona para mim?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+            <p>A ideia não é transformar você em personagem, nem pedir postagem diária. A constância é combinada a partir da sua rotina, e o conteúdo nasce do trabalho real, do cuidado e da prova que já existem no seu dia.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+            Vocês respondem por mim no WhatsApp?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+            <p>A consultoria organiza a condução da conversa, as respostas que mais se repetem, o próximo passo e o retorno combinado. Quem responde em cada momento é definido no plano, conforme a sua rotina e o que faz sentido para o seu atendimento.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+            Estou precisando de cliente agora. Em quanto tempo o resultado aparece?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+            <p>A U7 não trabalha com promessa milagrosa nem prazo inventado. Primeiro, a gente corrige o que impede a pessoa de encontrar, confiar e chamar. Depois, acompanha contato e conversa para ajustar a rota com base no que acontece.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+            Antes de decidir, eu consigo saber quanto custa?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+            <p>Consegue. O diagnóstico é gratuito. Depois dele, você recebe o caminho recomendado e o investimento com clareza, antes de decidir se quer seguir. O valor depende do que precisa ser organizado primeiro e do acompanhamento que faz sentido para o seu momento.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+            Vocês fazem só postagem ou trabalham com consultoria de marketing?
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+            <p>A U7 trabalha com consultoria de marketing. A gente olha o caminho que a pessoa faz até chamar e fechar, organiza o ponto em que a venda trava e só então decide o que produzir, onde aparecer e como conduzir a conversa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contato" aria-labelledby="contato-title" style="padding-top:0">
+    <div class="wrap contact-in">
+      <div class="contact-info">
+        <h2 id="contato-title">Seu trabalho já merece ser encontrado com a mesma confiança de quem já conhece você.</h2>
+        <p>Comece pelo diagnóstico gratuito no WhatsApp e veja qual é o próximo passo. Você conta como vende hoje e onde sente que trava. A gente retorna em até 24 horas, de segunda a sexta, das 9h às 18h.</p>
+        <ul class="info-list">
+          <li>
+            <span class="info-ico" aria-hidden="true">W</span>
+            <span><small>WhatsApp</small><a href="https://wa.me/5511934121551" target="_blank" rel="noopener">+55 (11) 93412-1551</a></span>
+          </li>
+          <li>
+            <span class="info-ico" aria-hidden="true">@</span>
+            <span><small>E-mail</small><a href="mailto:contato@u7midias.marketing">contato@u7midias.marketing</a></span>
+          </li>
+          <li>
+            <span class="info-ico" aria-hidden="true">IG</span>
+            <span><small>Instagram</small><a href="https://www.instagram.com/u7midias/" target="_blank" rel="noopener">@u7midias</a></span>
+          </li>
+          <li>
+            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <span><small>Horário de atendimento</small><strong>Segunda a sexta, das 9h às 18h</strong></span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form-card" id="diagForm" novalidate>
+        <h3>Conte como você vende hoje</h3>
+        <p>Preencha só o essencial para pedir o diagnóstico gratuito. A mensagem abre pronta no seu WhatsApp, você confere e envia do seu jeito.</p>
+        <div class="form-row">
+          <div class="field">
+            <label for="f-nome">Seu nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+          </div>
+          <div class="field">
+            <label for="f-negocio">Nome do negócio</label>
+            <input id="f-negocio" name="negocio" type="text" autocomplete="organization" placeholder="Nome do seu negócio" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="f-cidade">Cidade e bairro</label>
+            <input id="f-cidade" name="cidade" type="text" placeholder="Cidade e bairro" required>
+          </div>
+          <div class="field">
+            <label for="f-whats">WhatsApp com DDD</label>
+            <input id="f-whats" name="whats" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-desafio">Onde você sente que a venda trava hoje? <span class="opt">(opcional)</span></label>
+          <textarea id="f-desafio" name="desafio" placeholder="Ex.: a pessoa pergunta o preço e não responde mais"></textarea>
+        </div>
+        <button class="btn btn-dark" type="submit">Pedir diagnóstico gratuito no WhatsApp</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="privacy">Seus dados são usados só para o retorno deste contato. Nada de spam.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="rodape">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#topo" aria-label="U7 Mídias, voltar ao topo">
+          <span class="logo-mark" aria-hidden="true">U<em>7</em></span>
+          U7 Mídias
+        </a>
+        <p>Consultoria de marketing para quem já faz um bom trabalho e quer que mais gente chegue, confie e chame.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <h3>Navegação</h3>
+        <ul class="footer-links">
+          <li><a href="#caminho">O caminho até a venda</a></li>
+          <li><a href="#mecanismo">Como trabalhamos</a></li>
+          <li><a href="#diagnostico">Diagnóstico</a></li>
+          <li><a href="/noticias/">Notícias</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Fale com a U7</h3>
+        <ul class="footer-contact">
+          <li><a href="https://wa.me/5511934121551" target="_blank" rel="noopener">WhatsApp +55 (11) 93412-1551</a></li>
+          <li><a href="mailto:contato@u7midias.marketing">contato@u7midias.marketing</a></li>
+          <li><a href="https://www.instagram.com/u7midias/" target="_blank" rel="noopener">Instagram @u7midias</a></li>
+          <li>Segunda a sexta, das 9h às 18h</li>
+          <li>Consultoria de marketing</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 U7 Mídias. Todos os direitos reservados.</span>
+      <span>Retorno em até 24 horas, de segunda a sexta.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" id="floatWa" href="https://wa.me/5511934121551?text=Ol%C3%A1%2C%20U7%20M%C3%ADdias!%20Quero%20pedir%20o%20diagn%C3%B3stico%20gratuito%20do%20meu%20neg%C3%B3cio.%20Vou%20contar%20como%20vendo%20hoje%20e%20onde%20sinto%20que%20trava." target="_blank" rel="noopener" aria-label="Pedir diagnóstico gratuito no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+  Diagnóstico gratuito
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* menu mobile */
+  var toggle = document.getElementById("menuToggle");
+  var nav = document.getElementById("mainNav");
+  toggle.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  });
+  nav.addEventListener("click", function(e){
+    if (e.target.closest("a")) {
+      nav.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Abrir menu");
+    }
+  });
+
+  /* FAQ acordeão (um aberto por vez) */
+  var questions = Array.prototype.slice.call(document.querySelectorAll(".faq-q"));
+  questions.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      var willOpen = btn.getAttribute("aria-expanded") !== "true";
+      questions.forEach(function(other){
+        other.setAttribute("aria-expanded", "false");
+        document.getElementById(other.getAttribute("aria-controls")).hidden = true;
+      });
+      if (willOpen) {
+        btn.setAttribute("aria-expanded", "true");
+        panel.hidden = false;
+      }
+    });
+  });
+
+  /* formulário -> WhatsApp */
+  var form = document.getElementById("diagForm");
+  var status = document.getElementById("formStatus");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var nome = document.getElementById("f-nome").value.trim();
+    var negocio = document.getElementById("f-negocio").value.trim();
+    var cidade = document.getElementById("f-cidade").value.trim();
+    var whats = document.getElementById("f-whats").value.trim();
+    var desafio = document.getElementById("f-desafio").value.trim();
+
+    var missing = [];
+    if (!nome) missing.push("seu nome");
+    if (!negocio) missing.push("o nome do negócio");
+    if (!cidade) missing.push("cidade e bairro");
+    if (!whats) missing.push("seu WhatsApp com DDD");
+    if (missing.length) {
+      status.textContent = "Falta preencher: " + missing.join(", ") + ".";
+      status.style.color = "#b3261e";
+      return;
+    }
+
+    var lines = [
+      "Olá, U7 Mídias! Quero pedir o diagnóstico gratuito do meu negócio. Vou contar como vendo hoje e onde sinto que trava.",
+      "",
+      "Nome: " + nome,
+      "Negócio: " + negocio,
+      "Cidade e bairro: " + cidade,
+      "Meu WhatsApp: " + whats
+    ];
+    if (desafio) lines.push("Onde sinto que a venda trava hoje: " + desafio);
+
+    var url = "https://wa.me/5511934121551?text=" + encodeURIComponent(lines.join("\n"));
+    status.style.color = "";
+    status.textContent = "Abrindo o WhatsApp com a mensagem pronta...";
+    window.open(url, "_blank", "noopener");
+  });
+
+  /* botão flutuante some sobre hero, contato e rodapé */
+  var floatBtn = document.getElementById("floatWa");
+  floatBtn.classList.add("is-hidden");
+  var hideZones = ["hero", "contato", "rodape"]
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  if ("IntersectionObserver" in window && hideZones.length) {
+    var visible = new Set();
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      });
+      floatBtn.classList.toggle("is-hidden", visible.size > 0);
+    }, { rootMargin: "0px 0px -12% 0px" });
+    hideZones.forEach(function(el){ observer.observe(el); });
+  } else {
+    floatBtn.classList.remove("is-hidden");
+  }
+})();
+</script>
+</body>
+</html>
