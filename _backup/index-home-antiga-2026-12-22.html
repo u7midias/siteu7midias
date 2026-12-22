@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cardápio num link com pedido pronto, anúncios, redes sociais e acompanhamento pra quem tem um pequeno negócio e quer vender mais. A U7 atende o Brasil todo.">
+<meta property="og:title" content="U7 Mídias · Marketing e Tecnologia">
+<meta property="og:description" content="Cardápio num link com pedido pronto, anúncios, redes sociais e acompanhamento pra quem tem um pequeno negócio e quer vender mais.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://u7midias.marketing/assets/img/logo-u7.jpg">
+<meta property="og:url" content="https://u7midias.marketing">
+<title>U7 Mídias · Marketing e Tecnologia</title>
+<link rel="icon" href="/assets/img/logo-u7.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    /* Paleta U7: verde, preto e branco */
+    --ink: #0b140e;
+    --text: #3f4a43;
+    --muted: #6b766f;
+    --line: #e2e8e4;
+    --bg: #ffffff;
+    --bg-alt: #f4f7f5;
+    --green-900: #0a1f0f;
+    --green-800: #0f2d17;
+    --brand: #1a7a3a;
+    --brand-soft: #e8f6ed;
+    --accent: #3ddc6e;
+    --font: 'Poppins', sans-serif;
+    --radius: 10px;
+    --shadow: 0 1px 2px rgba(11,20,14,0.04), 0 8px 24px rgba(11,20,14,0.06);
+  }
+
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  strong { font-weight: 600; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 1rem 3rem; display: flex; align-items: center; justify-content: space-between;
+    background: rgba(255,255,255,0.94); backdrop-filter: blur(12px);
+    border-bottom: 1px solid transparent; transition: border-color .2s;
+  }
+  nav.rolou { border-bottom-color: var(--line); }
+  .logo img { height: 36px; width: auto; display: block; border-radius: 8px; }
+  .nav-links { display: flex; gap: 2.25rem; list-style: none; align-items: center; }
+  .nav-links a { color: var(--text); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color .2s; }
+  .nav-links a:hover { color: var(--brand); }
+  .nav-links a.nav-cta { background: var(--green-800); color: #fff; padding: 0.6rem 1.3rem; border-radius: 6px; font-weight: 600; }
+  .nav-links a.nav-cta:hover { background: var(--brand); color: #fff; }
+
+  /* BOTÕES */
+  .btn-primary, .btn-link {
+    display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font); font-size: 0.95rem; font-weight: 600; text-decoration: none; transition: all .2s;
+  }
+  .btn-primary { background: var(--green-800); color: #fff; padding: 0.95rem 1.9rem; border-radius: 6px; }
+  .btn-primary:hover { background: var(--brand); }
+  .btn-link { color: var(--ink); padding: 0.95rem 0.25rem; }
+  .btn-link:hover { color: var(--brand); }
+
+  /* SEÇÕES BASE */
+  section { padding: 7rem 3rem; background: var(--bg); }
+  .container { max-width: 1120px; margin: 0 auto; }
+  .section-eyebrow {
+    display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem;
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brand);
+  }
+  .section-eyebrow::before { content: ''; width: 22px; height: 2px; background: var(--accent); border-radius: 2px; }
+  .section-title { font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; color: var(--ink); margin-bottom: 1rem; }
+  .section-sub { font-size: 1.02rem; color: var(--muted); max-width: 560px; line-height: 1.75; }
+
+  /* ABERTURA */
+  .abertura { min-height: 88vh; display: flex; align-items: center; padding: 9rem 3rem 6rem; }
+  .abertura .container { width: 100%; }
+  .abertura h1 { font-size: clamp(2.6rem, 6.4vw, 5.2rem); font-weight: 700; line-height: 1.04; letter-spacing: -0.045em; color: var(--ink); max-width: 900px; margin-bottom: 1.75rem; }
+  .abertura h1 span { color: var(--brand); }
+  .abertura p { font-size: clamp(1.02rem, 1.4vw, 1.15rem); color: var(--muted); max-width: 540px; line-height: 1.75; margin-bottom: 2.5rem; }
+  .abertura-acoes { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+
+  /* SERVIÇOS */
+  #servicos { border-top: 1px solid var(--line); }
+  .servicos-topo { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
+  .servicos-lista { list-style: none; border-top: 1px solid var(--line); }
+  .servico {
+    display: grid; grid-template-columns: 4rem 1fr 1.4fr; gap: 2rem; align-items: baseline;
+    padding: 2.25rem 0; border-bottom: 1px solid var(--line);
+  }
+  .servico-num { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .servico h3 { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); line-height: 1.3; }
+  .servico-destaque { display: inline-block; margin-top: 0.55rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brand); background: var(--brand-soft); padding: 0.25rem 0.65rem; border-radius: 999px; }
+  .servico p { font-size: 0.98rem; color: var(--muted); line-height: 1.75; }
+
+  /* CONTATO (briefing) */
+  #contato { background: var(--bg-alt); }
+  .contato-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 4.5rem; margin-top: 3rem; align-items: start; }
+  .contato-info { display: flex; flex-direction: column; gap: 1.6rem; }
+  .contato-item { display: flex; gap: 1.1rem; align-items: center; }
+  .c-icon { width: 2.6rem; height: 2.6rem; border-radius: 8px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--line); color: var(--brand); font-weight: 700; font-size: 0.85rem; }
+  .contato-item h4 { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.15rem; }
+  .contato-item a, .contato-item span { color: var(--ink); font-size: 0.95rem; text-decoration: none; font-weight: 500; }
+  .contato-item a:hover { color: var(--brand); }
+
+  .form-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 2.5rem; box-shadow: var(--shadow); }
+  .form-card h3 { font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 1.6rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .form-group label { font-size: 0.78rem; font-weight: 500; color: var(--ink); }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; padding: 0.75rem 0.95rem; border: 1px solid #d3dbd6; border-radius: 6px;
+    background: #fff; color: var(--ink); font-family: var(--font); font-size: 0.9rem; outline: none; transition: border-color .2s, box-shadow .2s;
+  }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: #9aa49e; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+  .form-group textarea { resize: vertical; min-height: 96px; }
+  .form-submit { width: 100%; padding: 0.95rem; border: none; border-radius: 6px; cursor: pointer; background: var(--green-800); color: #fff; font-family: var(--font); font-size: 0.92rem; font-weight: 600; transition: background .2s; }
+  .form-submit:hover { background: var(--brand); }
+  .form-note { text-align: center; margin-top: 0.75rem; font-size: 0.78rem; color: var(--muted); }
+
+  /* FOOTER */
+  footer { background: var(--green-900); padding: 2.5rem 3rem; }
+  .footer-inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+  .footer-logo img { height: 28px; width: auto; display: block; border-radius: 6px; }
+  .footer-links { display: flex; gap: 2rem; list-style: none; }
+  .footer-links a { color: rgba(255,255,255,0.65); text-decoration: none; font-size: 0.85rem; transition: color .2s; }
+  .footer-links a:hover { color: #fff; }
+  .footer-copy { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+
+  /* BOTÃO FLUTUANTE */
+  .agent-btn {
+    position: fixed; bottom: 1.75rem; right: 1.75rem; z-index: 998;
+    display: flex; align-items: center; gap: 0.55rem; padding: 0.85rem 1.4rem; border-radius: 999px;
+    background: #25d366; color: #fff; text-decoration: none; font-family: var(--font); font-size: 0.86rem; font-weight: 600;
+    box-shadow: 0 8px 24px rgba(37,211,102,0.35); transition: transform .2s;
+  }
+  .agent-btn:hover { transform: translateY(-2px); }
+  .agent-btn-dot { width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+
+  /* MENU NO CELULAR */
+  .nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+  .nav-toggle span { display: block; width: 20px; height: 2px; border-radius: 2px; background: var(--ink); transition: transform .2s, opacity .2s; }
+  nav.aberto .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  nav.aberto .nav-toggle span:nth-child(2) { opacity: 0; }
+  nav.aberto .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* RESPONSIVO */
+  @media (max-width: 960px) {
+    nav { padding: 0.9rem 1rem; }
+    .nav-links { display: none; }
+    .nav-toggle { display: flex; }
+    nav.aberto { border-bottom-color: var(--line); }
+    nav.aberto .nav-links {
+      display: flex; flex-direction: column; align-items: stretch; gap: 0;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 16px 30px rgba(11,20,14,0.08);
+      padding: 0.5rem 1rem 1.25rem;
+    }
+    nav.aberto .nav-links li { border-bottom: 1px solid var(--line); }
+    nav.aberto .nav-links li:last-child { border-bottom: none; padding-top: 1rem; }
+    nav.aberto .nav-links a { display: block; padding: 0.95rem 0; font-size: 1rem; }
+    nav.aberto .nav-links a.nav-cta { text-align: center; padding: 0.9rem 1rem; }
+
+    section { padding: 4.5rem 1rem; }
+    .abertura { min-height: auto; padding: 8rem 1rem 4.5rem; }
+    .servico { grid-template-columns: 1fr; gap: 0.6rem; padding: 1.75rem 0; }
+    .contato-grid { grid-template-columns: 1fr; gap: 2.75rem; }
+    .form-row { grid-template-columns: 1fr; }
+    footer { padding: 2rem 1rem 6rem; }
+    .footer-inner { flex-direction: column; text-align: center; }
+    .footer-links { gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+    .agent-btn { bottom: 1rem; right: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo"><img src="/assets/img/logo-u7.jpg" alt="U7 Mídias"></a>
+  <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="menu-principal">
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="/noticias/">Notícias</a></li>
+    <li><a href="https://instagram.com/u7midias" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="#contato" class="nav-cta">Quero meu orçamento</a></li>
+  </ul>
+</nav>
+
+<section class="abertura">
+  <div class="container">
+    <h1>Marketing e <span>Tecnologia</span></h1>
+    <p>Para quem quer crescer de forma inteligente e independente</p>
+    <div class="abertura-acoes">
+      <a href="#contato" class="btn-primary">Quero meu orçamento</a>
+      <a href="#servicos" class="btn-link">Ver serviços →</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="container">
+    <div class="servicos-topo">
+      <div>
+        <div class="section-eyebrow">Serviços</div>
+        <h2 class="section-title">Como a gente ajuda</h2>
+      </div>
+    </div>
+
+    <ol class="servicos-lista">
+      <li class="servico">
+        <span class="servico-num">01</span>
+        <div>
+          <h3>Sistema de pedidos sob medida</h3>
+          <span class="servico-destaque">Mais procurado</span>
+        </div>
+        <p>Chega de pedido perdido no meio das conversas do WhatsApp. O cliente monta o pedido sozinho no seu link e ele chega pronto pra você, sem comissão por pedido. Prazo e valor combinados antes de começar.</p>
+      </li>
+      <li class="servico">
+        <span class="servico-num">02</span>
+        <div><h3>Anúncios no Instagram e Facebook</h3></div>
+        <p>Quem passa perto do seu negócio hoje pode ser cliente amanhã. A gente coloca o seu anúncio na frente dessas pessoas e mostra quanto cada real investido trouxe de volta.</p>
+      </li>
+      <li class="servico">
+        <span class="servico-num">03</span>
+        <div><h3>Redes sociais</h3></div>
+        <p>Perfil parado parece negócio fechado. A gente planeja, cria e publica os posts com a cara do seu negócio, e você não precisa ficar pensando no que postar.</p>
+      </li>
+      <li class="servico">
+        <span class="servico-num">04</span>
+        <div><h3>Consultoria</h3></div>
+        <p>Você sabe que precisa de marketing, mas não sabe por onde começar nem se o dinheiro está indo pro lugar certo. A gente acompanha o seu negócio de perto e mostra o que fazer primeiro e o que está dando resultado.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="container">
+    <div class="section-eyebrow">Contato</div>
+    <h2 class="section-title">Fale com a U7</h2>
+
+    <div class="contato-grid">
+      <div>
+        <p class="section-sub" style="margin-bottom:2.5rem">Preencha o briefing. Quanto mais informações você enviar, mais precisa será a nossa proposta.</p>
+        <div class="contato-info">
+          <div class="contato-item">
+            <div class="c-icon">@</div>
+            <div>
+              <h4>E-mail</h4>
+              <a href="mailto:contato@u7midias.marketing">contato@u7midias.marketing</a>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="c-icon">W</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <span>+55 (11) 93412-1551</span>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="c-icon">IG</div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/u7midias" target="_blank" rel="noopener">@u7midias</a>
+            </div>
+          </div>
+          <div class="contato-item">
+            <div class="c-icon">H</div>
+            <div>
+              <h4>Horário de atendimento</h4>
+              <span>Segunda a sexta, das 9h às 18h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Briefing do projeto</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nome do estabelecimento</label>
+            <input type="text" placeholder="Ex: Restaurante do João" id="inp-negocio">
+          </div>
+          <div class="form-group">
+            <label>Tipo de negócio</label>
+            <select id="inp-tipo">
+              <option value="">Selecione</option>
+              <option>Restaurante / Alimentação</option>
+              <option>Saúde e Bem-estar</option>
+              <option>Advocacia / Jurídico</option>
+              <option>Educação / Cursos</option>
+              <option>Varejo / Loja</option>
+              <option>Serviços</option>
+              <option>Outro</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Cidade e bairro</label>
+            <input type="text" placeholder="Ex: Piracicaba — Centro" id="inp-cidade">
+          </div>
+          <div class="form-group">
+            <label>Serviço de interesse</label>
+            <select id="inp-servico">
+              <option value="">Selecione</option>
+              <option>Tráfego Pago</option>
+              <option>Redes Sociais</option>
+              <option>Consultoria Estratégica</option>
+              <option>Sistema de pedidos sob medida</option>
+              <option>Pacote Completo</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Qual é o maior desafio do negócio hoje?</label>
+          <textarea placeholder="Ex: pouco movimento, pedidos desorganizados, dificuldade em atrair novos clientes..." id="inp-desafio"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Seu nome</label>
+            <input type="text" placeholder="Seu nome completo" id="inp-nome">
+          </div>
+          <div class="form-group">
+            <label>WhatsApp com DDD</label>
+            <input type="tel" placeholder="(11) 99999-9999" id="inp-tel">
+          </div>
+        </div>
+        <button class="form-submit" onclick="enviarBriefing()">Enviar briefing pelo WhatsApp</button>
+        <p class="form-note">Retornamos em até 24 horas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <a href="#" class="footer-logo"><img src="/assets/img/logo-u7.jpg" alt="U7 Mídias"></a>
+    <ul class="footer-links">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="/noticias/">Notícias</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 U7 Mídias. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="agent-btn" href="https://wa.me/5511934121551?text=Ol%C3%A1%2C%20U7!%20Vi%20o%20site%20e%20quero%20meu%20or%C3%A7amento%20gratuito%20%F0%9F%99%8B" target="_blank" rel="noopener">
+  <span class="agent-btn-dot"></span>
+  Quero meu orçamento
+</a>
+
+<script>
+function enviarBriefing() {
+  const v = id => (document.getElementById(id)?.value || '').trim();
+  const negocio = v('inp-negocio');
+  const tipo = v('inp-tipo');
+  const cidade = v('inp-cidade');
+  const servico = v('inp-servico');
+  const desafio = v('inp-desafio');
+  const nome = v('inp-nome');
+  const tel = v('inp-tel');
+
+  if (!nome || !negocio) {
+    alert('Por favor, preencha pelo menos seu nome e o nome do estabelecimento.');
+    return;
+  }
+
+  let msg = 'Olá, U7! Preenchi o briefing no site e quero meu orçamento 🙋\n\n';
+  msg += '*Nome:* ' + nome + '\n';
+  msg += '*Estabelecimento:* ' + negocio + '\n';
+  if (tipo) msg += '*Tipo de negócio:* ' + tipo + '\n';
+  if (cidade) msg += '*Cidade/bairro:* ' + cidade + '\n';
+  if (servico) msg += '*Serviço de interesse:* ' + servico + '\n';
+  if (desafio) msg += '*Maior desafio:* ' + desafio + '\n';
+  if (tel) msg += '*Meu WhatsApp:* ' + tel;
+
+  window.open('https://wa.me/5511934121551?text=' + encodeURIComponent(msg), '_blank');
+}
+</script>
+
+<script>
+(function () {
+  var nav = document.querySelector('nav');
+  var botao = document.querySelector('.nav-toggle');
+  if (!nav || !botao) return;
+  function fechar() { nav.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); botao.setAttribute('aria-label', 'Abrir menu'); }
+  botao.addEventListener('click', function () {
+    var abre = !nav.classList.contains('aberto');
+    nav.classList.toggle('aberto', abre);
+    botao.setAttribute('aria-expanded', abre ? 'true' : 'false');
+    botao.setAttribute('aria-label', abre ? 'Fechar menu' : 'Abrir menu');
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', fechar); });
+  function marcar() { nav.classList.toggle('rolou', window.scrollY > 8); }
+  window.addEventListener('scroll', marcar, { passive: true }); marcar();
+})();
+</script>
+</body>
+</html>
